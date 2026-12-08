@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a2d">
+  <title>UP Police Constable — Preparation Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">UP</div>
+        <div>
+          <div class="brand-title">CONSTABLE</div>
+          <div class="brand-subtitle">PREPARATION TRACKER</div>
+        </div>
+      </div>
+
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="dashboard"><span class="nav-icon">◫</span> Dashboard</button>
+      </nav>
+      <div class="nav-label">SYLLABUS TRACKER</div>
+      <nav class="main-nav" aria-label="Syllabus subjects">
+        <button class="nav-item" data-view="GK"><span class="nav-icon">▦</span><span>General Knowledge</span><span class="nav-count">213</span></button>
+        <button class="nav-item" data-view="Hindi"><span class="nav-icon">अ</span><span>General Hindi</span><span class="nav-count">58</span></button>
+        <button class="nav-item" data-view="Maths_Mental"><span class="nav-icon">∑</span><span>Numerical &amp; Mental</span><span class="nav-count">83</span></button>
+        <button class="nav-item" data-view="Reasoning_IQ"><span class="nav-icon">◇</span><span>Mental Aptitude &amp; Reasoning</span><span class="nav-count">38</span></button>
+      </nav>
+      <div class="nav-label">REVISION &amp; ANALYSIS</div>
+      <nav class="main-nav" aria-label="Revision and analysis">
+        <button class="nav-item" data-view="current-affairs"><span class="nav-icon">◷</span> Current Affairs</button>
+        <button class="nav-item" data-view="mock-tests"><span class="nav-icon">▤</span> Mock Tests</button>
+        <button class="nav-item" data-view="crosswalk"><span class="nav-icon">☷</span> Official Syllabus Map</button>
+        <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span> Backup &amp; Settings</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="offline-pill"><span class="live-dot"></span> Works offline</div>
+        <p>Your progress is saved in this browser on this device.</p>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>UP POLICE</span><b>/</b><strong id="pageCrumb">Dashboard</strong></div>
+        <div class="top-actions">
+          <span class="saved-indicator"><span class="live-dot"></span> Auto-saved</span>
+          <button class="btn btn-quiet" id="exportTop">Export backup</button>
+        </div>
+      </header>
+
+      <main class="content" id="app" tabindex="-1"></main>
+      <footer class="footer-note">Built for structured preparation · Your data stays in your browser unless you export it.</footer>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+  <script src="app.js"></script>
+</body>
+</html>
